@@ -1,6 +1,7 @@
 # Use the latest LTS version of Node.js for better security and stability
 FROM node:22-alpine
 RUN apk upgrade --no-cache
+RUN npm install -g npm@latest
 
 # Set the working directory in the container
 WORKDIR /app
