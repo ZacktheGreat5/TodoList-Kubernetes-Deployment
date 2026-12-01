@@ -1,5 +1,5 @@
 # Use the latest LTS version of Node.js for better security and stability
-FROM node:22-slim
+FROM node:20-alpine
 
 # Set the working directory in the container
 WORKDIR /app
