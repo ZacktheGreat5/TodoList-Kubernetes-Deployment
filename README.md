@@ -1,3 +1,27 @@
+M10: Create your first CI and CD Pipeline:
+What is the difference between CI and CD?
+CI builds and validates the changes made, CD validates the results, pushing the image to the registry.
+
+Why should the Docker image be built and scanned before it is pushed to the container registry?
+To make sure its configured correctly and doesn't have any vulnerabilities.
+
+What would happen if the CI build failed?
+It wouldn't run anything and nothing gets pushed to the registry.
+
+Why is it useful to store Docker images in a container registry?
+It can be better controlled and accessed, and any environment can grab the images.
+
+What additional step would be required to deploy this image into Kubernetes?
+Were missing things like a cluster to reference the image of the ECR and more permissions.
+
+<img width="958" height="958" alt="image" src="https://github.com/user-attachments/assets/209d283f-5806-487c-89fc-86d6bc788d38" />
+<img width="975" height="958" alt="image" src="https://github.com/user-attachments/assets/66eca738-e68f-4907-8fd2-016b1e156ff3" />
+
+<img width="975" height="431" alt="image" src="https://github.com/user-attachments/assets/c8752704-f398-4714-8868-13428b7cf4c8" />
+<img width="975" height="260" alt="image" src="https://github.com/user-attachments/assets/e2747714-b5f8-4714-b525-2bbc4ed23eae" />
+
+
+
 ## About
 
 This app is a Todo app that use React, Redux, and Netlify Lambda functions. This is basically a demo to make sure we containerize the app and deploy it to Kubernetes using helm charts, and using Minikube or Kind.
