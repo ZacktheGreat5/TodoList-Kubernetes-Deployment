@@ -14,13 +14,10 @@ It can be better controlled and accessed, and any environment can grab the image
 What additional step would be required to deploy this image into Kubernetes?
 Were missing things like a cluster to reference the image of the ECR and more permissions.
 
-<img width="958" height="958" alt="image" src="https://github.com/user-attachments/assets/209d283f-5806-487c-89fc-86d6bc788d38" />
-<img width="975" height="958" alt="image" src="https://github.com/user-attachments/assets/66eca738-e68f-4907-8fd2-016b1e156ff3" />
-
-<img width="975" height="431" alt="image" src="https://github.com/user-attachments/assets/c8752704-f398-4714-8868-13428b7cf4c8" />
-<img width="975" height="260" alt="image" src="https://github.com/user-attachments/assets/e2747714-b5f8-4714-b525-2bbc4ed23eae" />
-
-
+![Screenshot](ImagesM10/m101.png)
+![Screenshot](ImagesM10/m102.png)
+![Screenshot](ImagesM10/m103.png)
+![Screenshot](ImagesM10/m104.png)
 
 ## About
 
